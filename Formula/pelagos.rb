@@ -10,18 +10,18 @@
 class Pelagos < Formula
   desc "Fast Linux container runtime — OCI-compatible, namespaces, cgroups v2, seccomp, networking"
   homepage "https://github.com/pelagos-containers/pelagos"
-  version "0.65.126"
+  version "0.65.127"
   license "Apache-2.0"
 
   on_linux do
     on_intel do
       url "https://github.com/pelagos-containers/pelagos/releases/download/v#{version}/pelagos-x86_64-linux"
-      sha256 "abe71527f436e9c1af93d06e4e0ac261580ed6fbeb3ad9bded0fc72ebee28b27"
+      sha256 "011ef6c0ed011e75363c650d76b0b6095edfdbb2fe26f842fddc87d23a48a78a"
     end
 
     on_arm do
       url "https://github.com/pelagos-containers/pelagos/releases/download/v#{version}/pelagos-aarch64-linux"
-      sha256 "45333556a51c55bbbf3ed4c2a40b074834ab7ee5449f94d234436812214a85dd"
+      sha256 "52a99a1d71387757833861c14ddd9d34b132ab26817e535dcb409a764f09a040"
     end
   end
 
